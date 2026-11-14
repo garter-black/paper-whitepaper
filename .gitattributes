@@ -1,0 +1,5 @@
+# Byte-exact capture repo: never convert line endings.
+# This machine's SYSTEM-level gitconfig sets core.autocrlf=true (Trap 1 of the lane skill),
+# which rewrote LF->CRLF at checkout, so every fresh clone failed the pinned digest.
+# `* -text` disables all EOL conversion for every path, in both directions.
+* -text

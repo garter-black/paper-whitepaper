@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "project": "paper-whitepaper",
+  "artifact": "index.html",
+  "class": "CAPTURE-ONLY",
+  "class_note": "Captured production bytes; no authored source exists for this page (SOURCE-OF-TRUTH-PLAN.md section 2 criterion 1 fails). This manifest pins the capture and detects drift. It is not evidence of regeneration from source.",
+  "bytes": 183545,
+  "sha256": "e503fd31c73229e215964793a10f3ece516b0815b5e523f97f1dcb6f1d42a19e",
+  "cr_bytes": 1069,
+  "captured_from": "https://paper-whitepaper.pages.dev/",
+  "capture_verified_utc": "2026-11-14T01:47Z",
+  "verified_equal": {
+    "working_tree": true,
+    "git_blob": true,
+    "live_pages_dev": true
+  },
+  "host_note": "Custom host whitepaper.black.industries serves 184,520 B (+975 B Worker injection); pages.dev is the origin.",
+  "decision_record": "D:/HecateGithub/PBIWebsites/decisions/paper-whitepaper.md"
+}
